@@ -34,7 +34,11 @@ export default function Navbar() {
         </div>
 
         <div className="hidden md:flex items-center gap-4">
-          <Button variant="default" className="gap-2 bg-secondary hover:bg-secondary/90 text-white shadow-lg shadow-secondary/20 font-bold">
+          <Button 
+            variant="default" 
+            className="gap-2 bg-secondary hover:bg-secondary/90 text-white shadow-lg shadow-secondary/20 font-bold"
+            onClick={() => window.location.href = 'tel:+34612345678'}
+          >
             <Phone className="w-4 h-4" />
             +34 612 345 678
           </Button>
@@ -51,7 +55,13 @@ export default function Navbar() {
             <SheetContent>
               <div className="flex flex-col gap-6 mt-10">
                 <NavLinks />
-                <Button className="w-full gap-2 bg-secondary hover:bg-secondary/90 text-white font-bold">
+                <Button 
+                  className="w-full gap-2 bg-secondary hover:bg-secondary/90 text-white font-bold"
+                  onClick={() => {
+                    window.location.href = 'tel:+34612345678';
+                    setIsOpen(false);
+                  }}
+                >
                   <Phone className="w-4 h-4" />
                   Llamar Ahora
                 </Button>

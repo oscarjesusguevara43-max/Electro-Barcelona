@@ -87,13 +87,13 @@ export default function Contact() {
             {/* Placeholder Map */}
             <div className="mt-12 h-64 bg-slate-200 rounded-2xl overflow-hidden relative">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47833.22572166567!2d2.1158564175323865!3d41.39265217437149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2f2605f67f9%3A0x6a2c3a5e5e6e6e6!2sBarcelona%2C%20Spain!5e0!3m2!1sen!2sus!4v1625680000000!5m2!1sen!2sus" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.464295314545!2d2.1648934766579673!3d41.38575997129994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2f90a931327%3A0x675402a5c8e4a938!2sPl.%20de%20Catalunya%2C%20Barcelona%2C%20Spain!5e0!3m2!1sen!2sus!4v1705500000000!5m2!1sen!2sus" 
                   width="100%" 
                   height="100%" 
                   style={{ border: 0 }} 
                   allowFullScreen 
                   loading="lazy"
-                  title="Barcelona Map"
+                  title="ElectroPro Barcelona Location"
                 ></iframe>
             </div>
           </div>

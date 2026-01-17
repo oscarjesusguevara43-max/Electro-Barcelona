@@ -48,11 +48,20 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="flex flex-col sm:flex-row gap-4 justify-center items-center"
           >
-            <Button size="lg" className="h-14 px-8 text-lg gap-2 w-full sm:w-auto bg-secondary hover:bg-secondary/90 text-white shadow-xl shadow-secondary/20">
+            <Button 
+              size="lg" 
+              className="h-14 px-8 text-lg gap-2 w-full sm:w-auto bg-secondary hover:bg-secondary/90 text-white shadow-xl shadow-secondary/20"
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+            >
               Solicitar Presupuesto
               <ArrowRight className="w-5 h-5" />
             </Button>
-            <Button size="lg" variant="outline" className="h-14 px-8 text-lg gap-2 w-full sm:w-auto border-white/20 bg-white/10 text-white hover:bg-white/20 backdrop-blur-sm">
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="h-14 px-8 text-lg gap-2 w-full sm:w-auto border-white/20 bg-white/10 text-white hover:bg-white/20 backdrop-blur-sm"
+              onClick={() => window.location.href = 'tel:+34612345678'}
+            >
               <Phone className="w-5 h-5" />
               Llamar Ahora
             </Button>
